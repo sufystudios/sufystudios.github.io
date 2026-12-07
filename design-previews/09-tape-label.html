@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>09 — Tape Label</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#1a1814;--surface:#252119;--line:#3d3729;--text:#e8dcc8;--muted:#a89878;--accent:#d4a574;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Sans",sans-serif;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.7;}
+  a{color:var(--accent);text-decoration:none;}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem;}
+  header{padding:1.5rem 0;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--line);}
+  .brand{font-family:var(--mono);font-size:1.25rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.05em;}
+  nav a{color:var(--muted);margin-left:1.5rem;font-size:0.85rem;text-transform:uppercase;letter-spacing:0.05em;font-family:var(--mono);}
+  .hero{padding:4rem 0;}
+  .eyebrow{font-family:var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:0.15em;font-size:0.75rem;}
+  h1{font-family:var(--mono);font-size:clamp(2.5rem,8vw,4.5rem);font-weight:600;line-height:1.1;margin:0.5rem 0;text-transform:uppercase;letter-spacing:0.02em;}
+  .lede{color:var(--muted);font-size:1.1rem;max-width:45ch;margin:0 0 2rem;}
+  .btn{display:inline-block;padding:0.6rem 1.5rem;font-family:var(--mono);font-size:0.85rem;text-transform:uppercase;letter-spacing:0.05em;border:1px solid var(--accent);color:var(--accent);margin-right:0.75rem;}
+  .btn.primary{background:var(--accent);color:var(--bg);}
+  section{padding:3rem 0;border-top:2px solid var(--line);}
+  h2{font-family:var(--mono);font-weight:600;font-size:1.25rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--accent);margin:0 0 1.5rem;}
+  .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));}
+  .card{background:var(--surface);border:1px solid var(--line);padding:1.25rem;}
+  .cover{aspect-ratio:1;background:repeating-linear-gradient(0deg,var(--line) 0 1px,transparent 1px 4px),linear-gradient(135deg,var(--surface),var(--bg));border:1px solid var(--line);margin-bottom:0.75rem;}
+  .card h3{font-family:var(--mono);font-size:1rem;font-weight:500;margin:0 0 0.2rem;text-transform:uppercase;letter-spacing:0.02em;}
+  .meta{color:var(--muted);font-size:0.8rem;margin:0 0 0.5rem;font-family:var(--mono);}
+  footer{padding:2rem 0 3rem;border-top:2px solid var(--line);color:var(--muted);font-size:0.85rem;font-family:var(--mono);}
+  .tags{list-style:none;padding:0;display:flex;gap:0.75rem;}
+  .tags li{padding:0.4rem 1rem;border:1px solid var(--line);font-family:var(--mono);font-size:0.85rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--accent);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <p class="eyebrow">Independent Record Label · Fremantle, WA</p>
+    <h1>Sufystudios</h1>
+    <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+    <a class="btn primary" href="#music">Listen</a><a class="btn" href="#apps">Apps</a>
+  </div>
+  <section>
+    <h2>About</h2>
+    <p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p>
+  </section>
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands">
+    <h2>Bands</h2>
+    <ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul>
+  </section>
+  <section id="apps">
+    <h2>Apps</h2>
+    <div class="grid">
+      <div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div>
+      <div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div>
+      <div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div>
+    </div>
+  </section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy)</footer>
+</div>
+</body>
+</html>

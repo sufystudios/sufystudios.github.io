@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sufystudios — Frederick Bertram (Sufy) — Music &amp; Apps</title>
-  <meta name="description" content="Sufystudios: Frederick Bertram, artist name Sufy. Ambient music, live flute improvisation, sacred vocal settings and original synth instruments. Independent record label in Fremantle, Western Australia.">
+  <title>Sufystudios — Frederick Bertram (Sufy) — Apps &amp; Music</title>
+  <meta name="description" content="Sufystudios: apps by Frederick Bertram (Sufy) — DroneSynth, Didgeridoo and Bahá'í Meditations — plus ambient music, live flute improvisation and sacred vocal settings. Independent record label in Fremantle, Western Australia.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f5f2eb'/%3E%3Ccircle cx='13' cy='14' r='5' fill='%23d4a83a'/%3E%3Ccircle cx='20' cy='13' r='4' fill='%23e0bb55'/%3E%3Ccircle cx='18' cy='20' r='4' fill='%23d4a83a'/%3E%3Cpath d='M10 26 Q18 20 26 6' stroke='%237a6a3a' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,12 +16,12 @@
   <header class="site-header">
     <a class="brand" href="#top">Sufystudios</a>
     <nav>
+      <a href="#apps">Apps</a>
       <a href="#about">About</a>
       <a href="#music">Music</a>
       <a href="#bands">Bands</a>
       <a href="#label">Label</a>
       <a href="#work">Work</a>
-      <a href="#apps">Apps</a>
       <a href="#photos">Photos</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -30,67 +31,106 @@
 
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <p class="eyebrow">Independent record label &amp; creative studio · Fremantle, Western Australia</p>
-      <h1>Sufy<span>studios</span></h1>
-      <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
-      <div class="hero-links">
-        <a class="button" href="#music">Listen</a>
-        <a class="button ghost" href="#apps">Apps</a>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 260 160">
+          <path d="M30 140 Q80 100 130 70 T230 20" stroke="#7a6a3a" stroke-width="2.5" fill="none"/>
+          <g fill="#d4a83a"><circle cx="80" cy="105" r="9"/><circle cx="95" cy="98" r="8"/><circle cx="90" cy="112" r="7"/><circle cx="105" cy="108" r="6"/></g>
+          <g fill="#e0bb55"><circle cx="150" cy="62" r="8"/><circle cx="163" cy="56" r="7"/><circle cx="158" cy="70" r="6"/></g>
+          <g fill="#d4a83a"><circle cx="205" cy="30" r="6"/><circle cx="216" cy="25" r="5"/><circle cx="211" cy="37" r="5"/></g>
+          <g fill="#4a6741"><ellipse cx="120" cy="85" rx="22" ry="5" transform="rotate(-30 120 85)"/><ellipse cx="185" cy="45" rx="20" ry="5" transform="rotate(-30 185 45)"/></g>
+          <g fill="#2d3a2e"><ellipse cx="60" cy="60" rx="7" ry="5" transform="rotate(-20 60 60)"/><rect x="65" y="25" width="2.5" height="36"/></g>
+          <g fill="#2d3a2e"><ellipse cx="220" cy="105" rx="7" ry="5" transform="rotate(-20 220 105)"/><rect x="225" y="70" width="2.5" height="36"/></g>
+        </svg>
       </div>
+      <p class="eyebrow">Independent record label &amp; app studio · Fremantle, Western Australia</p>
+      <h1>Sufy<em>studios</em></h1>
+      <p class="lede">Apps and music by Frederick Bertram, aka Sufy: instruments for drones and meditation, and ambient sounds, live improvisation and sacred vocal settings.</p>
+      <div class="hero-links">
+        <a class="button primary" href="#apps">Explore the apps</a>
+        <a class="button ghost" href="#music">Listen</a>
+      </div>
+    </section>
+
+    <!-- ============ APPS ============ -->
+    <section id="apps" class="section">
+      <h2>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" stroke="#7a6a3a" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="3" fill="#d4a83a"/></svg>
+        Apps
+      </h2>
+      <p class="prose">Instruments and companions I design and build myself.</p>
+      <div class="grid cards">
+        <article class="card">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 80 80"><rect x="6" y="6" width="68" height="68" rx="16" fill="#7a6a3a"/><g stroke="#f5f2eb" stroke-width="3" stroke-linecap="round"><path d="M18 40 Q26 24 34 40 T50 40 T66 40" fill="none"/></g><circle cx="58" cy="26" r="5" fill="#d4a83a"/></svg>
+          </div>
+          <h3><a href="https://sufystudios.github.io/DroneSynth-Website/">DroneSynth</a></h3>
+          <p class="meta">iOS · Android · desktop plugin</p>
+          <p>Hands-on synthesizer for deep, evolving drones, pads and ambient textures. Play on your phone or tablet, or connect to the free desktop plugin over Wi-Fi.</p>
+          <p class="app-links">
+            <a href="https://sufystudios.github.io/DroneSynth-Website/">Website</a> ·
+            <a href="https://apps.apple.com/app/dronesynth/id6804345659">App Store</a> ·
+            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.synthguide">Google Play</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 80 80"><rect x="6" y="6" width="68" height="68" rx="16" fill="#4a6741"/><path d="M34 16 L46 16 L52 64 L28 64 Z" fill="#c99a5b"/><ellipse cx="40" cy="64" rx="12" ry="4" fill="#8a6433"/><g fill="#f5f2eb"><circle cx="37" cy="30" r="1.6"/><circle cx="43" cy="30" r="1.6"/><circle cx="36" cy="42" r="1.6"/><circle cx="42" cy="42" r="1.6"/><circle cx="38" cy="54" r="1.6"/><circle cx="45" cy="54" r="1.6"/></g></svg>
+          </div>
+          <h3><a href="https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html">Didgeridoo</a></h3>
+          <p class="meta">iOS · Android</p>
+          <p>Play a didgeridoo on your phone or tablet. Its tone was learned from a real didgeridoo, with circular breathing, calls, rhythms, natural spaces and clapsticks.</p>
+          <p class="app-links">
+            <a href="https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html">Website</a> ·
+            <a href="https://apps.apple.com/app/id6840491662">App Store</a> ·
+            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.didgsynth">Google Play</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 80 80"><rect x="6" y="6" width="68" height="68" rx="16" fill="#0a2340"/><path d="M40 18 L44 30 L56 30 L46 37 L50 50 L40 42 L30 50 L34 37 L24 30 L36 30 Z" fill="#f2c46b"/><path d="M20 58 Q40 50 60 58" stroke="#f2c46b" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <h3><a href="https://sufystudios.github.io/bahai-apps/meditations/">Bahá'í Meditations</a></h3>
+          <p class="meta">iOS · Android</p>
+          <p>The Writings of Bahá'u'lláh, the Báb and 'Abdu'l-Bahá, read aloud with music, for prayer, study and rest. Free, with playlists and a sleep timer.</p>
+          <p class="app-links">
+            <a href="https://sufystudios.github.io/bahai-apps/meditations/">Website &amp; support</a>
+          </p>
+        </article>
+      </div>
+      <p class="more">More experiments and developer tools on <a href="https://github.com/sufystudios">GitHub →</a></p>
     </section>
 
     <!-- ============ ABOUT ============ -->
     <section id="about" class="section">
-      <h2>About</h2>
+      <h2>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#d4a83a"/></svg>
+        About
+      </h2>
       <div class="prose">
         <p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>, and I run <strong>Sufystudios</strong>, an independent record label.</p>
-        <p>My work moves between acoustic and electronic: live alto and concert flute improvisation, sacred vocal settings, and the synth instruments I design and build myself — like Drone Synth, which runs on Android and iOS and talks to a desktop plugin over Wi-Fi.</p>
+        <p>My work moves between acoustic and electronic: live alto and concert flute improvisation, sacred vocal settings, and the instruments I design and build myself — like DroneSynth and Didgeridoo.</p>
       </div>
     </section>
 
     <!-- ============ MUSIC ============ -->
     <section id="music" class="section">
-      <h2>Music</h2>
+      <h2>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="8" cy="17" rx="4" ry="3" fill="#7a6a3a"/><rect x="11" y="4" width="2" height="14" fill="#7a6a3a"/></svg>
+        Music
+      </h2>
       <div class="prose">
-        <p>Releases and improvisations, on <a href="https://music.youtube.com/@SufyMusic">YouTube Music</a>, <a href="https://open.spotify.com/artist/1NMSL6tboFeeFbdjUDLxjz">Spotify</a> and the other streaming services.</p>
-      </div>
-      <div class="grid releases">
-        <article class="release">
-          <div class="cover"></div>
-          <h3>Modes of Harp &amp; Flute</h3>
-          <p class="meta">Album · 7 songs</p>
-        </article>
-        <article class="release">
-          <div class="cover"></div>
-          <h3>Calm Wet and Warm</h3>
-          <p class="meta">Album · 5 songs</p>
-        </article>
-        <article class="release">
-          <div class="cover"></div>
-          <h3>From Light to Darkness</h3>
-          <p class="meta">Album · 7 songs</p>
-        </article>
-        <article class="release">
-          <div class="cover"></div>
-          <h3>Flight of the Honey Bee</h3>
-          <p class="meta">Album · 11 songs</p>
-        </article>
-        <article class="release">
-          <div class="cover"></div>
-          <h3>Garden</h3>
-          <p class="meta">Album · 4 songs</p>
-        </article>
-        <article class="release">
-          <div class="cover"></div>
-          <h3>Its Been a While</h3>
-          <p class="meta">Album · 1 song</p>
-        </article>
+        <p>Ambient and acoustic music, live improvisation and sacred vocal settings. Listen on <a href="https://www.youtube.com/@SufyMusic">YouTube</a>, <a href="https://music.youtube.com/@SufyMusic">YouTube Music</a> or <a href="https://open.spotify.com/artist/1NMSL6tboFeeFbdjUDLxjz">Spotify</a> — or search for <strong>Sufy</strong> on your favourite streaming service.</p>
       </div>
     </section>
 
     <!-- ============ BANDS ============ -->
     <section id="bands" class="section">
-      <h2>Bands</h2>
+      <h2>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)" fill="#4a6741"/></svg>
+        Bands
+      </h2>
       <div class="prose">
         <p>I write and perform with several bands and collaborators across ambient, folk and sacred music.</p>
       </div>
@@ -99,7 +139,6 @@
         <li>EnyO</li>
         <li>Priya</li>
       </ul>
-      <!-- TODO: add details per band (role, genre, links) as cards if you want -->
     </section>
 
     <!-- ============ LABEL ============ -->
@@ -115,53 +154,8 @@
     <section id="work" class="section">
       <h2>Professional</h2>
       <div class="prose">
-        <p>Musician, designer and developer. Flute (alto and concert), live improvisation, sacred vocal settings and synth instrument design. Open to collaborations, session work and commissions.</p>
+        <p>Musician, designer and developer. Flute (alto and concert), live improvisation, sacred vocal settings and instrument design. Open to collaborations, session work and commissions.</p>
       </div>
-    </section>
-
-    <!-- ============ APPS ============ -->
-    <section id="apps" class="section">
-      <h2>Apps</h2>
-      <div class="grid cards">
-        <article class="card">
-          <h3><a href="https://sufystudios.github.io/DroneSynth-Website/">Drone Synth</a></h3>
-          <p class="meta">iOS · Android · desktop plugin</p>
-          <p>Hands-on synthesizer for deep, evolving drones, pads and ambient textures, with a free desktop plugin you can play over Wi-Fi.</p>
-          <p class="app-links"><a href="https://sufystudios.github.io/DroneSynth-Website/">Website</a> · <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.synthguide">Google Play</a></p>
-        </article>
-        <article class="card">
-          <h3>Engrave</h3>
-          <p class="meta">iOS · Android</p>
-          <p>Learn any text by heart: prayers, poems, songs.</p>
-        </article>
-        <article class="card">
-          <h3>CubeTrainer</h3>
-          <p class="meta">iPhone · iPad</p>
-          <p>Teaches Rubik's Cube algorithms step by step.</p>
-        </article>
-        <article class="card">
-          <h3>Tartil</h3>
-          <p class="meta">Swift · MLX</p>
-          <p>Arabic recitation generator: speech-driven maqam melody.</p>
-        </article>
-        <article class="card">
-          <h3><a href="https://sufystudios.github.io/bahai-apps/">Bahá'í apps</a></h3>
-          <p class="meta">iOS · Android</p>
-          <p>Support pages and privacy policy for Sufy Studios' Bahá'í apps.</p>
-          <p class="app-links"><a href="https://sufystudios.github.io/bahai-apps/">Website</a></p>
-        </article>
-        <article class="card">
-          <h3><a href="https://github.com/sufystudios/auv3-test">auv3-test</a></h3>
-          <p class="meta">Developer tool · macOS</p>
-          <p>Test an Audio Unit (AUv3) plugin the way Logic Pro hosts it.</p>
-        </article>
-        <article class="card">
-          <h3><a href="https://github.com/sufystudios/plugin-check">plugin-check</a></h3>
-          <p class="meta">Developer tool</p>
-          <p>Validate VST3, AU and CLAP plugins with one report.</p>
-        </article>
-      </div>
-      <p class="more"><a href="https://github.com/sufystudios">More on GitHub →</a></p>
     </section>
 
     <!-- ============ PHOTOS ============ -->
@@ -190,9 +184,6 @@
           <p class="support-note">If my music or apps have been useful to you, you can leave a tip. It goes straight to me and helps keep the label independent. No pressure — listening and sharing is support too.</p>
           <a class="button donate" id="donate" href="https://www.paypal.com/donate/?business=fred.bertram@gmail.com&amp;currency_code=AUD" target="_blank" rel="noopener">Tip via PayPal</a>
         </div>
-        <!-- TODO: add email + other socials, e.g.
-             <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
-             <p><a href="https://instagram.com/...">Instagram</a> · <a href="https://sufystudios.bandcamp.com">Bandcamp</a></p> -->
       </div>
     </section>
 
@@ -200,7 +191,7 @@
 
   <footer class="site-footer">
     <span>© <span id="year">2026</span> Sufystudios · Frederick Bertram (Sufy)</span>
-    <span>Made independently.</span>
+    <span>Made independently in Fremantle.</span>
   </footer>
 
   <script>

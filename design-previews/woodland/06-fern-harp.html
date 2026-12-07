@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W6 — Fern &amp; Harp</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root { --bg: #eef0e6; --surface: #fbfcf7; --accent: #42604a; }
+  .hero { position: relative; overflow: hidden; }
+  .hero-flex { display: flex; gap: 3rem; align-items: center; }
+  .hero-art { width: 260px; flex-shrink: 0; }
+  .corner { position: absolute; width: 130px; opacity: 0.35; pointer-events: none; }
+  .corner.tl { top: 10px; left: -10px; }
+  .corner.br { bottom: 10px; right: -10px; transform: rotate(180deg); }
+  @media (max-width: 760px) { .hero-flex { flex-direction: column-reverse; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <svg class="corner tl" viewBox="0 0 100 100"><path d="M10 90 Q30 50 90 10" stroke="#42604a" stroke-width="2" fill="none"/><g fill="#7d9770"><ellipse cx="35" cy="62" rx="14" ry="4" transform="rotate(-45 35 62)"/><ellipse cx="50" cy="48" rx="12" ry="4" transform="rotate(-45 50 48)"/><ellipse cx="65" cy="35" rx="10" ry="3.5" transform="rotate(-45 65 35)"/><ellipse cx="28" cy="52" rx="12" ry="4" transform="rotate(45 28 52)"/><ellipse cx="43" cy="40" rx="11" ry="3.5" transform="rotate(45 43 40)"/></g></svg>
+    <svg class="corner br" viewBox="0 0 100 100"><path d="M10 90 Q30 50 90 10" stroke="#42604a" stroke-width="2" fill="none"/><g fill="#7d9770"><ellipse cx="35" cy="62" rx="14" ry="4" transform="rotate(-45 35 62)"/><ellipse cx="50" cy="48" rx="12" ry="4" transform="rotate(-45 50 48)"/><ellipse cx="65" cy="35" rx="10" ry="3.5" transform="rotate(-45 65 35)"/><ellipse cx="28" cy="52" rx="12" ry="4" transform="rotate(45 28 52)"/><ellipse cx="43" cy="40" rx="11" ry="3.5" transform="rotate(45 43 40)"/></g></svg>
+    <div class="hero-flex">
+      <div>
+        <p class="eyebrow">Fremantle · Western Australia</p>
+        <h1>Sufy<em>studios</em></h1>
+        <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+        <a class="btn primary" href="#music">Listen</a><a class="btn ghost" href="#apps">Apps</a>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 240 260">
+          <!-- harp -->
+          <path d="M70 230 L70 60 Q70 30 100 30 L160 30 L160 230 Z" fill="none" stroke="#a86b32" stroke-width="6"/>
+          <path d="M70 60 Q110 20 160 30" fill="none" stroke="#a86b32" stroke-width="6"/>
+          <g stroke="#8a6433" stroke-width="1.5">
+            <line x1="85" y1="52" x2="85" y2="228"/><line x1="98" y1="42" x2="98" y2="228"/>
+            <line x1="111" y1="36" x2="111" y2="228"/><line x1="124" y1="32" x2="124" y2="228"/>
+            <line x1="137" y1="31" x2="137" y2="228"/><line x1="150" y1="31" x2="150" y2="228"/>
+          </g>
+          <line x1="55" y1="230" x2="175" y2="230" stroke="#a86b32" stroke-width="8" stroke-linecap="round"/>
+          <!-- fern frond over the harp -->
+          <path d="M185 240 Q200 160 215 60" stroke="#42604a" stroke-width="2.5" fill="none"/>
+          <g fill="#7d9770">
+            <ellipse cx="196" cy="200" rx="16" ry="5" transform="rotate(-70 196 200)"/>
+            <ellipse cx="202" cy="165" rx="15" ry="5" transform="rotate(-75 202 165)"/>
+            <ellipse cx="207" cy="130" rx="13" ry="4.5" transform="rotate(-78 207 130)"/>
+            <ellipse cx="212" cy="98" rx="11" ry="4" transform="rotate(-80 212 98)"/>
+            <ellipse cx="216" cy="72" rx="9" ry="3.5" transform="rotate(-82 216 72)"/>
+          </g>
+          <g fill="#8ba37e">
+            <ellipse cx="206" cy="205" rx="14" ry="4.5" transform="rotate(-110 206 205)"/>
+            <ellipse cx="211" cy="170" rx="13" ry="4.5" transform="rotate(-105 211 170)"/>
+            <ellipse cx="216" cy="135" rx="11" ry="4" transform="rotate(-102 216 135)"/>
+            <ellipse cx="220" cy="102" rx="9" ry="3.5" transform="rotate(-100 220 102)"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <section id="about"><h2>About</h2><div class="prose"><p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p></div></section>
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><path d="M60 160 V60 Q60 40 80 40 H140 V160 Z" fill="none" stroke="#a86b32" stroke-width="5"/><g stroke="#8a6433" stroke-width="2"><line x1="78" y1="55" x2="78" y2="158"/><line x1="95" y1="45" x2="95" y2="158"/><line x1="112" y1="42" x2="112" y2="158"/><line x1="128" y1="42" x2="128" y2="158"/></g></svg></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><path d="M100 170 Q110 110 120 40" stroke="#42604a" stroke-width="3" fill="none"/><g fill="#7d9770"><ellipse cx="108" cy="130" rx="18" ry="6" transform="rotate(-75 108 130)"/><ellipse cx="114" cy="95" rx="16" ry="5" transform="rotate(-78 114 95)"/><ellipse cx="119" cy="62" rx="13" ry="4.5" transform="rotate(-80 119 62)"/></g></svg></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g fill="#8ba37e"><ellipse cx="80" cy="100" rx="30" ry="9" transform="rotate(-45 80 100)"/><ellipse cx="120" cy="100" rx="30" ry="9" transform="rotate(45 120 100)"/></g><circle cx="100" cy="100" r="8" fill="#a86b32"/></svg></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><path d="M60 160 V70 Q60 50 80 50 H130" fill="none" stroke="#a86b32" stroke-width="4"/><g stroke="#8a6433" stroke-width="1.5"><line x1="75" y1="62" x2="75" y2="158"/><line x1="90" y1="54" x2="90" y2="158"/><line x1="105" y1="52" x2="105" y2="158"/><line x1="120" y1="52" x2="120" y2="158"/></g><ellipse cx="150" cy="130" rx="20" ry="6" transform="rotate(-60 150 130)" fill="#7d9770"/></svg></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands"><h2>Bands</h2><ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul></section>
+  <section id="apps"><h2>Apps</h2><div class="grid"><div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div><div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div><div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div></div></section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy) · <a href="index.html">← all variations</a></footer>
+</div>
+</body>
+</html>

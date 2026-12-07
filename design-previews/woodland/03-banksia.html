@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W3 — Banksia Lines</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root { --bg: #f1ede2; --accent: #55683f; }
+  .hero { border-bottom: 3px double var(--line); }
+  .hero-flex { display: flex; align-items: center; gap: 3rem; }
+  .hero-art { width: 220px; flex-shrink: 0; }
+  h1 { font-size: clamp(2.8rem, 7vw, 4.5rem); }
+  .divider { display: flex; justify-content: center; padding: 0.5rem 0; }
+  @media (max-width: 700px) { .hero-flex { flex-direction: column-reverse; gap: 1.5rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <div class="hero-flex">
+      <div>
+        <p class="eyebrow">Fremantle · Western Australia</p>
+        <h1>Sufy<em>studios</em></h1>
+        <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+        <a class="btn primary" href="#music">Listen</a><a class="btn ghost" href="#apps">Apps</a>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 200 300">
+          <!-- banksia cone -->
+          <rect x="80" y="40" width="40" height="120" rx="20" fill="#c99a5b"/>
+          <g stroke="#8a6433" stroke-width="1.5">
+            <path d="M84 55 h32 M84 70 h32 M84 85 h32 M84 100 h32 M84 115 h32 M84 130 h32 M84 145 h32"/>
+          </g>
+          <g stroke="#8a6433" stroke-width="1" fill="none">
+            <path d="M100 42 v116 M88 46 v108 M112 46 v108"/>
+          </g>
+          <!-- serrated leaves -->
+          <path d="M80 180 L60 200 L70 205 L58 218 L70 222 L60 236 L74 238 L68 252 L84 250 L84 266 L98 258 L100 180 Z" fill="#7d9770"/>
+          <path d="M120 180 L140 200 L130 205 L142 218 L130 222 L140 236 L126 238 L132 252 L116 250 L116 266 L102 258 L100 180 Z" fill="#6b8a5e"/>
+          <line x1="100" y1="160" x2="100" y2="280" stroke="#4a6741" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <section id="about"><h2>About</h2><div class="prose"><p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p></div></section>
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><rect x="80" y="55" width="40" height="90" rx="20" fill="#c99a5b"/><g stroke="#8a6433" stroke-width="2"><path d="M84 70 h32 M84 85 h32 M84 100 h32 M84 115 h32 M84 130 h32"/></g></svg></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><path d="M100 40 L80 70 L90 75 L75 95 L90 100 L78 122 L95 122 L90 145 L110 140 L100 160 L120 145 L118 125 L132 125 L122 105 L135 100 L122 80 L130 75 Z" fill="#7d9770"/></svg></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><rect x="70" y="60" width="26" height="80" rx="13" fill="#c99a5b"/><rect x="104" y="75" width="26" height="80" rx="13" fill="#b3854a"/></svg></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g stroke="#55683f" stroke-width="3" fill="none"><path d="M100 160 V70"/><path d="M100 120 Q60 110 50 70"/><path d="M100 100 Q140 90 150 50"/></g><circle cx="100" cy="55" r="16" fill="#c99a5b"/></svg></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands"><h2>Bands</h2><ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul></section>
+  <section id="apps"><h2>Apps</h2><div class="grid"><div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div><div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div><div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div></div></section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy) · <a href="index.html">← all variations</a></footer>
+</div>
+</body>
+</html>

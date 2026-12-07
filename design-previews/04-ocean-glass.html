@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 — Ocean Glass</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#071a1f;--surface:rgba(255,255,255,0.04);--line:rgba(255,255,255,0.1);--text:#e8f4f2;--muted:#8ab5b0;--accent:#5eead4;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",sans-serif;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:radial-gradient(ellipse at 20% 0%,#0d3338 0%,var(--bg) 60%);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.7;min-height:100vh;}
+  a{color:var(--accent);text-decoration:none;}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem;}
+  header{padding:1.5rem 0;display:flex;justify-content:space-between;align-items:center;}
+  .brand{font-family:var(--serif);font-size:1.6rem;color:var(--text);}
+  nav a{color:var(--muted);margin-left:1.5rem;font-size:0.9rem;}
+  .hero{padding:6rem 0 4rem;}
+  .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:0.15em;font-size:0.75rem;}
+  h1{font-family:var(--serif);font-size:clamp(3.5rem,10vw,7rem);font-weight:400;line-height:1;margin:0.5rem 0;}
+  h1 em{color:var(--accent);font-style:italic;}
+  .lede{color:var(--muted);font-size:1.1rem;max-width:42ch;margin:0 0 2rem;}
+  .btn{display:inline-block;padding:0.65rem 1.5rem;border-radius:999px;font-size:0.9rem;backdrop-filter:blur(10px);}
+  .btn.primary{background:var(--accent);color:#04201a;}
+  .btn.ghost{border:1px solid var(--line);color:var(--text);margin-left:0.75rem;}
+  section{padding:3.5rem 0;}
+  h2{font-family:var(--serif);font-weight:400;font-size:2rem;margin:0 0 1.5rem;}
+  .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.25rem;backdrop-filter:blur(10px);}
+  .cover{aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,rgba(94,234,212,0.15),rgba(94,234,212,0.02));margin-bottom:0.75rem;border:1px solid var(--line);}
+  .card h3{font-family:var(--serif);font-size:1.2rem;margin:0 0 0.2rem;}
+  .meta{color:var(--muted);font-size:0.8rem;margin:0 0 0.5rem;}
+  footer{padding:2rem 0 3rem;color:var(--muted);font-size:0.85rem;border-top:1px solid var(--line);}
+  .tags{list-style:none;padding:0;display:flex;gap:0.6rem;}
+  .tags li{padding:0.4rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:0.95rem;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <p class="eyebrow">Fremantle · Indian Ocean</p>
+    <h1>Sufy<em>studios</em></h1>
+    <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+    <a class="btn primary" href="#music">Listen</a><a class="btn ghost" href="#apps">Apps</a>
+  </div>
+  <section>
+    <h2>About</h2>
+    <p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p>
+  </section>
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands">
+    <h2>Bands</h2>
+    <ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul>
+  </section>
+  <section id="apps">
+    <h2>Apps</h2>
+    <div class="grid">
+      <div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p><p>Hands-on synthesizer for evolving drones.</p></div>
+      <div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p><p>Learn any text by heart.</p></div>
+      <div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p><p>Teaches Rubik's Cube algorithms.</p></div>
+    </div>
+  </section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy)</footer>
+</div>
+</body>
+</html>

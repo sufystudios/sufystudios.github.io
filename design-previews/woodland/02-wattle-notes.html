@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W2 — Wattle &amp; Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root { --accent: #7a6a3a; }
+  .hero { text-align: center; }
+  .lede { margin-left: auto; margin-right: auto; }
+  .hero-art { width: 260px; margin: 0 auto 1.5rem; }
+  h2 { display: flex; align-items: center; gap: 0.6rem; }
+  h2 svg { width: 26px; height: 26px; flex-shrink: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <div class="hero-art">
+      <svg viewBox="0 0 260 160">
+        <path d="M30 140 Q80 100 130 70 T230 20" stroke="#7a6a3a" stroke-width="2.5" fill="none"/>
+        <g fill="#d4a83a"><circle cx="80" cy="105" r="9"/><circle cx="95" cy="98" r="8"/><circle cx="90" cy="112" r="7"/><circle cx="105" cy="108" r="6"/></g>
+        <g fill="#e0bb55"><circle cx="150" cy="62" r="8"/><circle cx="163" cy="56" r="7"/><circle cx="158" cy="70" r="6"/></g>
+        <g fill="#d4a83a"><circle cx="205" cy="30" r="6"/><circle cx="216" cy="25" r="5"/><circle cx="211" cy="37" r="5"/></g>
+        <g fill="#4a6741"><ellipse cx="120" cy="85" rx="22" ry="5" transform="rotate(-30 120 85)"/><ellipse cx="185" cy="45" rx="20" ry="5" transform="rotate(-30 185 45)"/></g>
+        <!-- music notes among the blossom -->
+        <g fill="#2d3a2e"><ellipse cx="60" cy="60" rx="7" ry="5" transform="rotate(-20 60 60)"/><rect x="65" y="25" width="2.5" height="36"/></g>
+        <g fill="#2d3a2e"><ellipse cx="220" cy="105" rx="7" ry="5" transform="rotate(-20 220 105)"/><rect x="225" y="70" width="2.5" height="36"/></g>
+      </svg>
+    </div>
+    <p class="eyebrow">Fremantle · Western Australia</p>
+    <h1>Sufy<em>studios</em></h1>
+    <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+    <a class="btn primary" href="#music">Listen</a><a class="btn ghost" href="#apps">Apps</a>
+  </div>
+  <section id="about"><h2><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#d4a83a"/></svg>About</h2><div class="prose"><p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p></div></section>
+  <section id="music">
+    <h2><svg viewBox="0 0 24 24"><ellipse cx="8" cy="17" rx="4" ry="3" fill="#7a6a3a"/><rect x="11" y="4" width="2" height="14" fill="#7a6a3a"/></svg>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g fill="#d4a83a"><circle cx="90" cy="95" r="14"/><circle cx="115" cy="85" r="12"/><circle cx="105" cy="112" r="11"/><circle cx="128" cy="105" r="9"/></g></svg></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><ellipse cx="100" cy="140" rx="16" ry="11" fill="#2d3a2e" transform="rotate(-20 100 140)"/><rect x="113" y="55" width="5" height="88" fill="#2d3a2e"/><path d="M118 55 Q150 60 148 85 Q132 72 118 78 Z" fill="#2d3a2e"/></svg></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g fill="#e0bb55"><circle cx="80" cy="80" r="10"/><circle cx="95" cy="72" r="9"/><circle cx="88" cy="90" r="8"/></g><ellipse cx="130" cy="130" rx="14" ry="10" fill="#2d3a2e"/><rect x="141" y="70" width="4" height="62" fill="#2d3a2e"/></svg></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g fill="#d4a83a"><circle cx="70" cy="70" r="8"/><circle cx="130" cy="60" r="7"/><circle cx="150" cy="130" r="9"/></g><path d="M50 160 Q100 120 160 40" stroke="#7a6a3a" stroke-width="2" fill="none"/></svg></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands"><h2><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)" fill="#4a6741"/></svg>Bands</h2><ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul></section>
+  <section id="apps"><h2><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#7a6a3a" stroke-width="2" fill="none"/></svg>Apps</h2><div class="grid"><div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div><div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div><div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div></div></section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy) · <a href="index.html">← all variations</a></footer>
+</div>
+</body>
+</html>

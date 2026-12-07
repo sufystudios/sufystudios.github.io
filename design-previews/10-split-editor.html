@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 — Split Editor</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0f0f0f;--surface:#1a1a1a;--line:#2a2a2a;--text:#e5e5e5;--muted:#888;--accent:#fff;--sans:"Sora",sans-serif;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.7;}
+  a{color:var(--accent);text-decoration:none;}
+  .layout{display:grid;grid-template-columns:280px 1fr;min-height:100vh;}
+  .sidebar{background:var(--surface);border-right:1px solid var(--line);padding:2rem 1.5rem;position:sticky;top:0;height:100vh;overflow-y:auto;}
+  .brand{font-size:1.25rem;font-weight:600;margin:0 0 0.5rem;}
+  .role{color:var(--muted);font-size:0.85rem;margin:0 0 2rem;}
+  nav{display:flex;flex-direction:column;gap:0.25rem;}
+  nav a{color:var(--muted);padding:0.5rem 0;font-size:0.9rem;border-bottom:1px solid var(--line);transition:color 0.2s;}
+  nav a:hover{color:var(--text);}
+  .main{padding:3rem 2.5rem;max-width:800px;}
+  .hero{padding-bottom:3rem;border-bottom:1px solid var(--line);margin-bottom:3rem;}
+  .eyebrow{color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;font-size:0.75rem;margin:0 0 1rem;}
+  h1{font-size:clamp(2.5rem,6vw,4rem);font-weight:400;line-height:1.1;margin:0 0 1.5rem;letter-spacing:-0.02em;}
+  .lede{color:var(--muted);font-size:1.1rem;max-width:45ch;margin:0 0 2rem;}
+  .btn{display:inline-block;padding:0.6rem 1.5rem;font-size:0.9rem;border:1px solid var(--line);margin-right:0.75rem;border-radius:4px;}
+  .btn.primary{background:var(--text);color:var(--bg);}
+  section{padding:2.5rem 0;border-bottom:1px solid var(--line);}
+  section:last-child{border-bottom:none;}
+  h2{font-size:1.25rem;font-weight:500;margin:0 0 1.5rem;}
+  .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));}
+  .card{background:var(--surface);border:1px solid var(--line);padding:1.25rem;border-radius:8px;}
+  .cover{aspect-ratio:1;background:var(--line);border-radius:4px;margin-bottom:0.75rem;}
+  .card h3{font-size:1rem;font-weight:500;margin:0 0 0.2rem;}
+  .meta{color:var(--muted);font-size:0.8rem;margin:0 0 0.5rem;}
+  footer{padding:2rem 0;color:var(--muted);font-size:0.85rem;}
+  .tags{list-style:none;padding:0;display:flex;gap:0.5rem;flex-wrap:wrap;}
+  .tags li{padding:0.35rem 0.9rem;border:1px solid var(--line);border-radius:4px;font-size:0.85rem;}
+  @media (max-width: 900px){.layout{grid-template-columns:1fr;}.sidebar{position:relative;height:auto;border-right:none;border-bottom:1px solid var(--line);}}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <h1 class="brand">Sufystudios</h1>
+    <p class="role">Independent record label<br>Fremantle, Western Australia</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#music">Music</a>
+      <a href="#bands">Bands</a>
+      <a href="#label">Label</a>
+      <a href="#apps">Apps</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <div class="hero">
+      <p class="eyebrow">Frederick Bertram · aka Sufy</p>
+      <h1>Ambient &amp; acoustic music, live improvisation, sacred vocal settings and original synth instruments.</h1>
+      <a class="btn primary" href="#music">Listen</a><a class="btn" href="#apps">Apps</a>
+    </div>
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>, and I run <strong>Sufystudios</strong>, an independent record label.</p>
+    </section>
+    <section id="music">
+      <h2>Music</h2>
+      <div class="grid">
+        <div class="card"><div class="cover"></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+        <div class="card"><div class="cover"></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+        <div class="card"><div class="cover"></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+        <div class="card"><div class="cover"></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+      </div>
+    </section>
+    <section id="bands">
+      <h2>Bands</h2>
+      <ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul>
+    </section>
+    <section id="apps">
+      <h2>Apps</h2>
+      <div class="grid">
+        <div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div>
+        <div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div>
+        <div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div>
+      </div>
+    </section>
+    <footer>© 2026 Sufystudios · Frederick Bertram (Sufy)</footer>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W10 — Cockatoo &amp; Quaver</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root { --bg: #f6f2e9; --accent: #46586b; }
+  .hero { text-align: center; }
+  .lede { margin-left: auto; margin-right: auto; }
+  .hero-art { width: 300px; margin: 0 auto; }
+  h1 em { color: var(--accent); }
+  .btn.primary { background: var(--accent); }
+  h2 { color: var(--accent); }
+  .branch { border-top: 2px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <div class="hero-art">
+      <svg viewBox="0 0 300 260">
+        <!-- branch -->
+        <path d="M20 200 Q150 185 280 195" stroke="#6b5138" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <g fill="#7d9770">
+          <ellipse cx="60" cy="180" rx="22" ry="7" transform="rotate(-30 60 180)"/>
+          <ellipse cx="245" cy="180" rx="22" ry="7" transform="rotate(30 245 180)"/>
+          <ellipse cx="90" cy="205" rx="18" ry="6" transform="rotate(20 90 205)"/>
+        </g>
+        <!-- black cockatoo (white tail bands = white-tailed black cockatoo, WA) -->
+        <g>
+          <path d="M150 90 Q135 95 132 120 Q128 155 140 180 L160 180 Q172 155 168 120 Q165 95 150 90 Z" fill="#2e2a26"/>
+          <path d="M150 90 Q140 70 150 58 Q158 48 166 56 Q172 64 164 74 Q160 82 158 90 Z" fill="#2e2a26"/>
+          <!-- crest -->
+          <path d="M158 52 Q150 38 156 28 Q160 40 164 42 Q162 32 168 26 Q168 38 172 44 Q172 52 166 56 Z" fill="#2e2a26"/>
+          <!-- beak -->
+          <path d="M164 62 Q178 62 176 72 Q172 80 162 76 Z" fill="#8a8578"/>
+          <circle cx="158" cy="62" r="3" fill="#e8dcc8"/>
+          <!-- cheek patch -->
+          <ellipse cx="152" cy="74" rx="7" ry="5" fill="#e8dcc8"/>
+          <!-- tail with white band -->
+          <path d="M142 180 L136 224 L168 224 L160 180 Z" fill="#2e2a26"/>
+          <rect x="139" y="200" width="27" height="10" fill="#e8dcc8" transform="rotate(-4 152 205)"/>
+          <!-- wing -->
+          <path d="M138 110 Q128 140 138 170 Q146 150 144 120 Z" fill="#443e37"/>
+          <!-- feet -->
+          <path d="M144 180 L142 192 M158 180 L160 191" stroke="#8a8578" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <!-- floating quavers -->
+        <g fill="#46586b">
+          <ellipse cx="225" cy="80" rx="9" ry="6.5" transform="rotate(-20 225 80)"/>
+          <rect x="232" y="38" width="3.5" height="44"/>
+          <path d="M235 38 Q258 44 254 66 Q242 54 235 58 Z"/>
+          <ellipse cx="85" cy="105" rx="8" ry="6" transform="rotate(-20 85 105)"/>
+          <rect x="91" y="68" width="3" height="39"/>
+        </g>
+      </svg>
+    </div>
+    <p class="eyebrow">Fremantle · Western Australia</p>
+    <h1>Sufy<em>studios</em></h1>
+    <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+    <a class="btn primary" href="#music">Listen</a><a class="btn ghost" href="#apps">Apps</a>
+  </div>
+  <section id="about"><h2>About</h2><div class="prose"><p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p></div></section>
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><path d="M100 60 Q85 65 82 90 Q78 120 90 145 L110 145 Q122 120 118 90 Q115 65 100 60 Z" fill="#2e2a26"/><path d="M100 60 Q92 45 100 35 Q108 27 114 34 Q119 41 112 50 Q108 55 107 60 Z" fill="#2e2a26"/><path d="M112 42 Q124 42 122 50 Q119 57 110 53 Z" fill="#8a8578"/><ellipse cx="104" cy="52" rx="5" ry="4" fill="#e8dcc8"/></svg></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><ellipse cx="100" cy="135" rx="16" ry="11" fill="#46586b" transform="rotate(-20 100 135)"/><rect x="112" y="55" width="5" height="82" fill="#46586b"/><path d="M117 55 Q150 62 145 88 Q130 74 117 80 Z" fill="#46586b"/></svg></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><path d="M30 140 Q100 128 170 136" stroke="#6b5138" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#7d9770"><ellipse cx="60" cy="122" rx="20" ry="6" transform="rotate(-30 60 122)"/><ellipse cx="140" cy="122" rx="20" ry="6" transform="rotate(30 140 122)"/></g><g fill="#46586b"><ellipse cx="100" cy="80" rx="10" ry="7"/><rect x="107" y="42" width="3.5" height="40"/></g></svg></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><path d="M100 70 Q88 75 86 95 Q83 118 92 138 L108 138 Q117 118 114 95 Q112 75 100 70 Z" fill="#2e2a26"/><path d="M94 138 L90 165 L112 165 L107 138 Z" fill="#2e2a26"/><rect x="92" y="148" width="19" height="7" fill="#e8dcc8"/></svg></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands"><h2>Bands</h2><ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul></section>
+  <section id="apps"><h2>Apps</h2><div class="grid"><div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div><div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div><div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div></div></section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy) · <a href="index.html">← all variations</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W5 — Grass Tree Rhythm</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root { --bg: #f3efe4; --accent: #3f5a3a; }
+  .hero { text-align: center; }
+  .lede { margin-left: auto; margin-right: auto; }
+  .hero-art { width: 300px; margin: 0 auto; }
+  .pulse { transform-origin: center; animation: pulse 4s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0.85; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <div class="hero-art">
+      <svg viewBox="0 0 300 260">
+        <!-- sound-wave rings -->
+        <g class="pulse" stroke="#a86b32" fill="none" stroke-width="1.5">
+          <circle cx="150" cy="110" r="105"/><circle cx="150" cy="110" r="88"/>
+        </g>
+        <!-- grass tree (balga): trunk + spiky crown + flower spike -->
+        <rect x="138" y="140" width="24" height="90" rx="6" fill="#4a3b2a"/>
+        <g stroke="#6b8a5e" stroke-width="2.5" stroke-linecap="round">
+          <path d="M150 140 L150 60"/><path d="M150 140 L110 70"/><path d="M150 140 L190 70"/>
+          <path d="M150 140 L85 95"/><path d="M150 140 L215 95"/>
+          <path d="M150 140 L70 125"/><path d="M150 140 L230 125"/>
+          <path d="M150 140 L120 55"/><path d="M150 140 L180 55"/>
+          <path d="M150 140 L100 60"/><path d="M150 140 L200 60"/>
+        </g>
+        <g stroke="#7d9770" stroke-width="2" stroke-linecap="round">
+          <path d="M150 140 L135 50"/><path d="M150 140 L165 50"/>
+          <path d="M150 140 L75 80"/><path d="M150 140 L225 80"/>
+        </g>
+        <!-- flower spike -->
+        <line x1="150" y1="140" x2="150" y2="20" stroke="#8a6433" stroke-width="4"/>
+        <rect x="144" y="15" width="12" height="45" rx="6" fill="#c99a5b"/>
+      </svg>
+    </div>
+    <p class="eyebrow">Fremantle · Western Australia</p>
+    <h1>Sufy<em>studios</em></h1>
+    <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+    <a class="btn primary" href="#music">Listen</a><a class="btn ghost" href="#apps">Apps</a>
+  </div>
+  <section id="about"><h2>About</h2><div class="prose"><p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p></div></section>
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g stroke="#6b8a5e" stroke-width="3" stroke-linecap="round"><path d="M100 130 L100 60"/><path d="M100 130 L60 75"/><path d="M100 130 L140 75"/><path d="M100 130 L45 110"/><path d="M100 130 L155 110"/></g><rect x="92" y="130" width="16" height="45" rx="4" fill="#4a3b2a"/></svg></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><line x1="100" y1="150" x2="100" y2="40" stroke="#8a6433" stroke-width="5"/><rect x="92" y="30" width="16" height="50" rx="8" fill="#c99a5b"/></svg></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g stroke="#a86b32" fill="none" stroke-width="2"><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="30"/></g><circle cx="100" cy="100" r="10" fill="#3f5a3a"/></svg></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><g stroke="#7d9770" stroke-width="2.5" stroke-linecap="round"><path d="M100 140 L70 50"/><path d="M100 140 L100 40"/><path d="M100 140 L130 50"/><path d="M100 140 L50 80"/><path d="M100 140 L150 80"/></g><rect x="92" y="140" width="16" height="35" rx="4" fill="#4a3b2a"/></svg></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands"><h2>Bands</h2><ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul></section>
+  <section id="apps"><h2>Apps</h2><div class="grid"><div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div><div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div><div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div></div></section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy) · <a href="index.html">← all variations</a></footer>
+</div>
+</body>
+</html>

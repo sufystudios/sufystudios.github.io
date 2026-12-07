@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W1 — Eucalyptus Whisper</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .hero { position: relative; }
+  .hero-art { position: absolute; top: 0; right: 0; width: min(420px, 45%); opacity: 0.55; pointer-events: none; }
+  .hero-content { position: relative; z-index: 1; max-width: 55%; }
+  @media (max-width: 760px) { .hero-art { display: none; } .hero-content { max-width: 100%; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sufystudios</a>
+    <nav><a href="#music">Music</a><a href="#bands">Bands</a><a href="#apps">Apps</a></nav>
+  </header>
+  <div class="hero">
+    <div class="hero-art">
+      <svg viewBox="0 0 420 500" fill="none">
+        <path d="M40 480 Q120 380 200 280 T380 60" stroke="#4a6741" stroke-width="3"/>
+        <ellipse cx="150" cy="330" rx="55" ry="16" transform="rotate(-45 150 330)" fill="#7d9770"/>
+        <ellipse cx="230" cy="240" rx="60" ry="17" transform="rotate(-45 230 240)" fill="#6b8a5e"/>
+        <ellipse cx="300" cy="150" rx="50" ry="15" transform="rotate(-45 300 150)" fill="#8ba37e"/>
+        <ellipse cx="120" cy="390" rx="40" ry="13" transform="rotate(45 120 390)" fill="#8ba37e"/>
+        <ellipse cx="200" cy="300" rx="45" ry="13" transform="rotate(45 200 300)" fill="#7d9770"/>
+        <ellipse cx="280" cy="200" rx="42" ry="12" transform="rotate(45 280 200)" fill="#9db58d"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow">Fremantle · Western Australia</p>
+      <h1>Sufy<em>studios</em></h1>
+      <p class="lede">Music by Frederick Bertram, aka Sufy: ambient and acoustic sounds, live improvisation, sacred vocal settings and original synth instruments.</p>
+      <a class="btn primary" href="#music">Listen</a><a class="btn ghost" href="#apps">Apps</a>
+    </div>
+  </div>
+  <section id="about"><h2>About</h2><div class="prose"><p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>.</p></div></section>
+  <section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><ellipse cx="100" cy="80" rx="45" ry="12" transform="rotate(-30 100 80)" fill="#7d9770"/><ellipse cx="100" cy="120" rx="40" ry="11" transform="rotate(30 100 120)" fill="#6b8a5e"/><path d="M60 160 Q100 120 140 80" stroke="#4a6741" stroke-width="2" fill="none"/></svg></div><h3>Modes of Harp &amp; Flute</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><ellipse cx="90" cy="100" rx="50" ry="14" transform="rotate(-60 90 100)" fill="#8ba37e"/><path d="M80 150 Q100 100 120 50" stroke="#4a6741" stroke-width="2" fill="none"/></svg></div><h3>Calm Wet and Warm</h3><p class="meta">Album · 5 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><ellipse cx="100" cy="100" rx="55" ry="15" fill="#7d9770"/><ellipse cx="100" cy="100" rx="35" ry="10" fill="#a4b896"/></svg></div><h3>From Light to Darkness</h3><p class="meta">Album · 7 songs</p></div>
+      <div class="card"><div class="cover"><svg viewBox="0 0 200 200"><ellipse cx="80" cy="80" rx="35" ry="10" transform="rotate(-45 80 80)" fill="#9db58d"/><ellipse cx="120" cy="120" rx="35" ry="10" transform="rotate(-45 120 120)" fill="#7d9770"/></svg></div><h3>Flight of the Honey Bee</h3><p class="meta">Album · 11 songs</p></div>
+    </div>
+  </section>
+  <section id="bands"><h2>Bands</h2><ul class="tags"><li>Hollow Reed</li><li>EnyO</li><li>Priya</li></ul></section>
+  <section id="apps"><h2>Apps</h2><div class="grid"><div class="card"><h3>Drone Synth</h3><p class="meta">iOS · Android · desktop</p></div><div class="card"><h3>Engrave</h3><p class="meta">iOS · Android</p></div><div class="card"><h3>CubeTrainer</h3><p class="meta">iPhone · iPad</p></div></div></section>
+  <footer>© 2026 Sufystudios · Frederick Bertram (Sufy) · <a href="index.html">← all variations</a></footer>
+</div>
+</body>
+</html>
