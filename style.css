@@ -218,6 +218,10 @@ h2 svg { width: 26px; height: 26px; flex-shrink: 0; }
 
 /* ---------- photos ---------- */
 
+.photo-single { max-width: 560px; }
+
+.section { scroll-margin-top: 5rem; }
+
 .photo-grid {
   display: grid;
   gap: 1rem;

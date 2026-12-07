@@ -30,21 +30,10 @@ Design: **Wattle & Notes** (Woodland Warm family) — cream, olive and wattle go
 | Didgeridoo | https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html | id6840491662 | xyz.sufystudios.didgsynth |
 | Bahá'í Meditations | https://sufystudios.github.io/bahai-apps/meditations/ | — | — |
 
-## Adding photos
+## Photo
 
-Put image files in `assets/photos/` using these names (jpg or png, any size):
-
-| File | Caption on the page |
-| --- | --- |
-| `studio.jpg` | In the studio |
-| `live.jpg` | Live |
-| `band.jpg` | With the band |
-| `portrait.jpg` | Portrait |
-| `label.jpg` | Sufystudios HQ |
-| `apps.jpg` | Building apps |
-
-To use other names or add tiles, edit the `<figure>` blocks in the Photos section of `index.html`.
-Until a file exists, its tile shows a "＋" placeholder.
+`assets/photos/flute.jpg` — Frederick playing concert flute, shown in the Photos section.
+To change it, replace that file (or edit the `<figure>` in the Photos section of `index.html`).
 
 ## Preview locally
 
