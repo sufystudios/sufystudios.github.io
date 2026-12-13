@@ -4,29 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sufystudios — Frederick Bertram (Sufy) — Apps &amp; Music</title>
-  <meta name="description" content="Sufystudios: apps by Frederick Bertram (Sufy) — DroneSynth, Didgeridoo and Bahá'í Meditations — plus ambient music, live flute improvisation and sacred vocal settings. Independent record label in Fremantle, Western Australia.">
+  <meta name="description" content="Sufystudios: apps by Frederick Bertram (Sufy) — DroneSynth, ModeScope, Didgeridoo, Bahá'í Meditations and Mashriq — plus ambient music, live flute improvisation and sacred vocal settings. Independent record label in Fremantle, Western Australia.">
+  <link rel="canonical" href="https://sufystudios.github.io/">
+  <meta name="theme-color" content="#f5f2eb">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sufystudios — Frederick Bertram (Sufy) — Apps &amp; Music">
+  <meta property="og:description" content="Apps by Frederick Bertram (Sufy) — DroneSynth, ModeScope, Didgeridoo, Bahá'í Meditations and Mashriq — plus ambient music, live flute improvisation and sacred vocal settings.">
+  <meta property="og:url" content="https://sufystudios.github.io/">
+  <meta property="og:image" content="https://sufystudios.github.io/assets/photos/flute.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sufystudios — Frederick Bertram (Sufy) — Apps &amp; Music">
+  <meta name="twitter:description" content="Apps by Frederick Bertram (Sufy) — DroneSynth, ModeScope, Didgeridoo, Bahá'í Meditations and Mashriq — plus ambient music, live flute improvisation and sacred vocal settings.">
+  <meta name="twitter:image" content="https://sufystudios.github.io/assets/photos/flute.jpg">
+
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f5f2eb'/%3E%3Ccircle cx='13' cy='14' r='5' fill='%23d4a83a'/%3E%3Ccircle cx='20' cy='13' r='4' fill='%23e0bb55'/%3E%3Ccircle cx='18' cy='20' r='4' fill='%23d4a83a'/%3E%3Cpath d='M10 26 Q18 20 26 6' stroke='%237a6a3a' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a class="brand" href="#top">Sufystudios</a>
-    <nav>
-      <a href="#apps">Apps</a>
-      <a href="#about">About</a>
-      <a href="#music">Music</a>
-      <a href="#bands">Bands</a>
-      <a href="#label">Label</a>
-      <a href="#work">Work</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="header-inner">
+      <a class="brand" href="#top">Sufystudios</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" aria-label="Primary">
+        <a href="#apps">Apps</a>
+        <a href="#about">About</a>
+        <a href="#music">Music</a>
+        <a href="#bands">Bands</a>
+        <a href="#label">Label</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
+  <main id="main">
 
     <!-- ============ HERO ============ -->
     <section class="hero">
@@ -60,11 +84,11 @@
       <div class="grid cards">
         <article class="card">
           <div class="app-icon" aria-hidden="true">
-            <svg viewBox="0 0 80 80"><rect x="6" y="6" width="68" height="68" rx="16" fill="#7a6a3a"/><g stroke="#f5f2eb" stroke-width="3" stroke-linecap="round"><path d="M18 40 Q26 24 34 40 T50 40 T66 40" fill="none"/></g><circle cx="58" cy="26" r="5" fill="#d4a83a"/></svg>
+            <img src="assets/icons/dronesynth.png" alt="" width="56" height="56" decoding="async">
           </div>
           <h3><a href="https://sufystudios.github.io/DroneSynth-Website/">DroneSynth</a></h3>
-          <p class="meta">iOS · Android · desktop plugin</p>
-          <p>Hands-on synthesizer for deep, evolving drones, pads and ambient textures. Play on your phone or tablet, or connect to the free desktop plugin over Wi-Fi.</p>
+          <p class="meta">iOS · Android · Mac · Windows</p>
+          <p>Hands-on analog-style synthesizer for deep, evolving drones, pads, and ambient textures, plus free DAW plugins.</p>
           <p class="app-links">
             <a href="https://sufystudios.github.io/DroneSynth-Website/">Website</a> ·
             <a href="https://apps.apple.com/app/dronesynth/id6804345659">App Store</a> ·
@@ -74,11 +98,24 @@
 
         <article class="card">
           <div class="app-icon" aria-hidden="true">
-            <svg viewBox="0 0 80 80"><rect x="6" y="6" width="68" height="68" rx="16" fill="#4a6741"/><path d="M34 16 L46 16 L52 64 L28 64 Z" fill="#c99a5b"/><ellipse cx="40" cy="64" rx="12" ry="4" fill="#8a6433"/><g fill="#f5f2eb"><circle cx="37" cy="30" r="1.6"/><circle cx="43" cy="30" r="1.6"/><circle cx="36" cy="42" r="1.6"/><circle cx="42" cy="42" r="1.6"/><circle cx="38" cy="54" r="1.6"/><circle cx="45" cy="54" r="1.6"/></g></svg>
+            <img src="assets/icons/modescope.png" alt="" width="56" height="56" decoding="async">
+          </div>
+          <h3><a href="https://sufystudios.github.io/DroneSynth-Website/modescope.html">ModeScope</a></h3>
+          <p class="meta">iOS · Android</p>
+          <p>Live key and mode detector, chord scope, spectrum analyser, key-signature &amp; lead-sheet camera reader, and 0.1-cent strobe tuner.</p>
+          <p class="app-links">
+            <a href="https://sufystudios.github.io/DroneSynth-Website/modescope.html">Website</a> ·
+            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.modescope">Google Play</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="app-icon" aria-hidden="true">
+            <img src="assets/icons/didgeridoo.png" alt="" width="56" height="56" decoding="async">
           </div>
           <h3><a href="https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html">Didgeridoo</a></h3>
           <p class="meta">iOS · Android</p>
-          <p>Play a didgeridoo on your phone or tablet. Its tone was learned from a real didgeridoo, with circular breathing, calls, rhythms, natural spaces and clapsticks.</p>
+          <p>Learned from recordings of a real didgeridoo, with circular breathing, overblown toots, barks, rhythms, and natural acoustic spaces.</p>
           <p class="app-links">
             <a href="https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html">Website</a> ·
             <a href="https://apps.apple.com/app/id6840491662">App Store</a> ·
@@ -88,13 +125,43 @@
 
         <article class="card">
           <div class="app-icon" aria-hidden="true">
-            <svg viewBox="0 0 80 80"><rect x="6" y="6" width="68" height="68" rx="16" fill="#0a2340"/><path d="M40 18 L44 30 L56 30 L46 37 L50 50 L40 42 L30 50 L34 37 L24 30 L36 30 Z" fill="#f2c46b"/><path d="M20 58 Q40 50 60 58" stroke="#f2c46b" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 80 80">
+              <rect width="80" height="80" rx="20" fill="#0a2340"/>
+              <circle cx="40" cy="40" r="29" fill="none" stroke="#f2c46b" stroke-opacity="0.22" stroke-width="1.25"/>
+              <path d="M40 16 L44.2 29.8 L58.5 29.8 L47 38.2 L51.4 52 L40 43.6 L28.6 52 L33 38.2 L21.5 29.8 L35.8 29.8 Z" fill="#f2c46b"/>
+              <path d="M19 60 Q40 52 61 60" stroke="#f2c46b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            </svg>
           </div>
           <h3><a href="https://sufystudios.github.io/bahai-apps/meditations/">Bahá'í Meditations</a></h3>
           <p class="meta">iOS · Android</p>
-          <p>The Writings of Bahá'u'lláh, the Báb and 'Abdu'l-Bahá, read aloud with music, for prayer, study and rest. Free, with playlists and a sleep timer.</p>
+          <p>The Writings of Bahá'u'lláh, the Báb, and 'Abdu'l-Bahá read aloud with music, playlists, and a sleep timer. Free.</p>
           <p class="app-links">
-            <a href="https://sufystudios.github.io/bahai-apps/meditations/">Website &amp; support</a>
+            <a href="https://sufystudios.github.io/bahai-apps/meditations/">Website</a> ·
+            <a href="https://apps.apple.com/app/id6839974674">App Store</a> ·
+            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.bahaimeditations">Google Play</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 80 80">
+              <rect width="80" height="80" rx="20" fill="#0a2340"/>
+              <g transform="translate(40 31)" fill="none" stroke="#f2c46b" stroke-width="1.6">
+                <circle r="14" stroke-opacity="0.35"/>
+                <polygon points="0,-13 4,-4 13,0 4,4 0,13 -4,4 -13,0 -4,-4" fill="#f2c46b" fill-opacity="0.22"/>
+                <polygon points="0,-13 4,-4 13,0 4,4 0,13 -4,4 -13,0 -4,-4" transform="rotate(45)"/>
+                <circle r="3" fill="#f2c46b" stroke="none"/>
+              </g>
+              <path d="M21 52 Q30.5 48 40 54 Q49.5 48 59 52 V63 Q49.5 59 40 65 Q30.5 59 21 63 Z" fill="none" stroke="#f2c46b" stroke-width="2" stroke-linejoin="round"/>
+              <line x1="40" y1="54" x2="40" y2="65" stroke="#f2c46b" stroke-width="1.75"/>
+            </svg>
+          </div>
+          <h3><a href="https://sufystudios.github.io/bahai-apps/mashriq/">Mashriq: Learn to Chant</a></h3>
+          <p class="meta">iOS · Android</p>
+          <p>Learn to chant the Arabic Bahá'í Writings word by word, with pronunciation, vowel marks, meanings, and authorized translation.</p>
+          <p class="app-links">
+            <a href="https://sufystudios.github.io/bahai-apps/mashriq/">Website</a> ·
+            <a href="https://apps.apple.com/app/id6838673002">App Store</a>
           </p>
         </article>
       </div>
@@ -192,19 +259,54 @@
   </main>
 
   <footer class="site-footer">
-    <span>© <span id="year">2026</span> Sufystudios · Frederick Bertram (Sufy)</span>
-    <span>Made independently in Fremantle.</span>
+    <div class="footer-meta">
+      <span>© <span id="year">2026</span> Sufystudios · Frederick Bertram (Sufy)</span>
+      <span>Made independently in Fremantle.</span>
+    </div>
+    <nav class="footer-links" aria-label="Privacy policies">
+      <a href="https://sufystudios.github.io/DroneSynth-Website/privacy-policy.html">Music apps privacy</a>
+      <a href="https://sufystudios.github.io/bahai-apps/privacy.html">Bahá'í apps privacy</a>
+    </nav>
   </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    (function () {
+      var yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-    // Photos: show a "+" tile until the image file exists
-    document.querySelectorAll('.photo img').forEach(function (img) {
-      function markMissing() { img.closest('.photo').classList.add('missing'); }
-      img.addEventListener('error', markMissing);
-      if (img.complete && img.naturalWidth === 0) markMissing();
-    });
+      // Mobile navigation toggle
+      var toggle = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-nav');
+      if (toggle && nav) {
+        function setMenuOpen(open) {
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          nav.classList.toggle('is-open', open);
+        }
+
+        toggle.addEventListener('click', function () {
+          var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+          setMenuOpen(!isOpen);
+        });
+
+        nav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () { setMenuOpen(false); });
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            setMenuOpen(false);
+            toggle.focus();
+          }
+        });
+      }
+
+      // Photos: show a "+" tile until the image file exists
+      document.querySelectorAll('.photo img').forEach(function (img) {
+        function markMissing() { img.closest('.photo').classList.add('missing'); }
+        img.addEventListener('error', markMissing);
+        if (img.complete && img.naturalWidth === 0) markMissing();
+      });
+    })();
   </script>
 </body>
 </html>
