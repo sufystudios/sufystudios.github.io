@@ -288,6 +288,28 @@
       <h2>Music</h2>
       <div class="prose">
         <p>Ambient and acoustic music, live improvisation and sacred vocal settings. Listen on <a href="https://www.youtube.com/@SufyMusic">YouTube</a>, <a href="https://music.youtube.com/@SufyMusic">YouTube Music</a> or <a href="https://open.spotify.com/artist/1NMSL6tboFeeFbdjUDLxjz">Spotify</a> — or search for <strong>Sufy</strong> on your favourite streaming service.</p>
+        <div class="spotify-playlist" data-src="https://open.spotify.com/embed/playlist/2ycTuYejca1jIZJJTgdlJg">
+          <button type="button" class="spotify-play">Play the playlist on Spotify</button>
+          <a class="spotify-open" href="https://open.spotify.com/playlist/2ycTuYejca1jIZJJTgdlJg">Open the playlist on Spotify</a>
+        </div>
+        <script>
+          document.querySelectorAll('.spotify-playlist .spotify-play').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var box = btn.parentElement;
+              var f = document.createElement('iframe');
+              f.src = box.dataset.src;
+              f.width = '100%';
+              f.height = '352';
+              f.style.borderRadius = '12px';
+              f.setAttribute('frameborder', '0');
+              f.setAttribute('allowfullscreen', '');
+              f.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture');
+              f.loading = 'lazy';
+              f.title = 'Sufy playlist on Spotify';
+              box.replaceChildren(f);
+            });
+          });
+        </script>
         <p>On Spotify: <a href="https://open.spotify.com/artist/1NMSL6tboFeeFbdjUDLxjz">Sufy</a> · <a href="https://open.spotify.com/artist/2aOI4DivyBgEusIA1PKwRT">Hollow Reed</a> · <a href="https://open.spotify.com/artist/0F2Xpwh2Ic9pgauWfpOGru">EnyO</a> · <a href="https://open.spotify.com/artist/4dFUnVkvg6TvaomcLVgsH5">Priya</a> · <a href="https://open.spotify.com/artist/0jXMUNE7BWAYhDq9edCDFD">Isabella's Garden</a> · <a href="https://open.spotify.com/artist/1Z2MgRWqfq6jCYjAqXNdkX">Raindrops of Remembrance</a> · <a href="https://open.spotify.com/artist/30J6mVGt0PFDqPf6Fuyjqh">Sita</a></p>
       </div>
     </section>
