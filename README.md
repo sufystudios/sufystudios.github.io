@@ -2,24 +2,31 @@
 
 The Sufystudios website, served with GitHub Pages at **https://sufystudios.github.io**.
 
-Design: **Wattle & Notes** (Woodland Warm family) — cream, olive and wattle gold, with hand-drawn SVG artwork (wattle blossom and quavers in the hero, an icon per app card).
+Design: **Liner Notes** (hub h2) — a record sleeve in cream with a dark notes panel. The apps are the "tracks": Side A (instruments), Side B (devotional), Bonus (music). Fonts: DM Serif Display for headings, IBM Plex Mono for everything else, both self-hosted in `fonts/`.
 
 ## Structure
 
-1. **Apps** (front and centre): DroneSynth, Didgeridoo, Bahá'í Meditations — each with website and store links
-2. About
-3. Music — links only (YouTube, YouTube Music, Spotify); no album grid
-4. Bands — Hollow Reed, EnyO, Priya
-5. The label
-6. Professional
-7. Photos
-8. Contact — social links + PayPal tip
+1. Studio strip (the shared top bar on every Sufy site)
+2. **Hero**: the sleeve (name and intro) and the notes panel. The notes are the site index; each app track opens to show its links.
+3. **Apps**: DroneSynth, ModeScope (App Store and Google Play badges), Didgeridoo, Bahá'í Meditations, Mashriq
+4. Now playing: three newest videos, lite YouTube embeds (thumbnail first; YouTube loads on click)
+5. About
+6. Music — links only (YouTube, YouTube Music, Spotify); no album grid
+7. Bands — Hollow Reed, EnyO, Priya
+8. The label
+9. Professional
+10. Photos and the PayPal tip
+11. Contact — social links
+12. Footer (shared support line and privacy links)
 
 ## Files
 
 - `index.html` — all page content
-- `style.css` — design and layout
+- `style.css` — design and layout (`@font-face` for the fonts in `fonts/`)
+- `fonts/` — self-hosted woff2 (DM Serif Display, IBM Plex Mono)
 - `assets/photos/` — photos used on the page
+- `assets/badges/` — App Store and Google Play badges
+- `assets/videos/` — YouTube thumbnails for the Now playing strip
 - `design-previews/` — local design explorations, not part of the site content
 
 ## App links
@@ -28,6 +35,7 @@ Design: **Wattle & Notes** (Woodland Warm family) — cream, olive and wattle go
 | --- | --- | --- | --- |
 | DroneSynth | https://sufystudios.github.io/DroneSynth-Website/ | id6804345659 | xyz.sufystudios.synthguide |
 | Didgeridoo | https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html | id6840491662 | xyz.sufystudios.didgsynth |
+| ModeScope | https://sufystudios.github.io/DroneSynth-Website/modescope.html | id6846103333 | xyz.sufystudios.modescope |
 | Bahá'í Meditations | https://sufystudios.github.io/bahai-apps/meditations/ | — | — |
 
 ## Photo

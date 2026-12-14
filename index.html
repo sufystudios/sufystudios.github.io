@@ -6,7 +6,7 @@
   <title>Sufystudios — Frederick Bertram (Sufy) — Apps &amp; Music</title>
   <meta name="description" content="Sufystudios: apps by Frederick Bertram (Sufy) — DroneSynth, ModeScope, Didgeridoo, Bahá'í Meditations and Mashriq — plus ambient music, live flute improvisation and sacred vocal settings. Independent record label in Fremantle, Western Australia.">
   <link rel="canonical" href="https://sufystudios.github.io/">
-  <meta name="theme-color" content="#f5f2eb">
+  <meta name="theme-color" content="#141414">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -21,14 +21,21 @@
   <meta name="twitter:description" content="Apps by Frederick Bertram (Sufy) — DroneSynth, ModeScope, Didgeridoo, Bahá'í Meditations and Mashriq — plus ambient music, live flute improvisation and sacred vocal settings.">
   <meta name="twitter:image" content="https://sufystudios.github.io/assets/photos/flute.jpg">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f5f2eb'/%3E%3Ccircle cx='13' cy='14' r='5' fill='%23d4a83a'/%3E%3Ccircle cx='20' cy='13' r='4' fill='%23e0bb55'/%3E%3Ccircle cx='18' cy='20' r='4' fill='%23d4a83a'/%3E%3Cpath d='M10 26 Q18 20 26 6' stroke='%237a6a3a' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23e9e2d2'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23141414'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23d9a441'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Studio strip: same markup on every Sufy site -->
+  <nav class="studio-strip" aria-label="Sufy Studios sites">
+    <a class="studio-strip-home" href="https://sufystudios.github.io/">Sufy Studios</a>
+    <a href="https://sufystudios.github.io/DroneSynth-Website/">DroneSynth</a>
+    <a href="https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html">Didgeridoo</a>
+    <a href="https://sufystudios.github.io/DroneSynth-Website/modescope.html">ModeScope</a>
+    <a href="https://sufystudios.github.io/bahai-apps/">Meditations</a>
+    <a href="https://sufystudios.github.io/bahai-apps/">Mashriq</a>
+  </nav>
 
   <header class="site-header">
     <div class="header-inner">
@@ -42,6 +49,7 @@
         <a href="#apps">Apps</a>
         <a href="#about">About</a>
         <a href="#music">Music</a>
+        <a href="#now-playing">Videos</a>
         <a href="#bands">Bands</a>
         <a href="#label">Label</a>
         <a href="#work">Work</a>
@@ -52,34 +60,95 @@
 
   <main id="main">
 
-    <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 260 160">
-          <path d="M30 140 Q80 100 130 70 T230 20" stroke="#7a6a3a" stroke-width="2.5" fill="none"/>
-          <g fill="#d4a83a"><circle cx="80" cy="105" r="9"/><circle cx="95" cy="98" r="8"/><circle cx="90" cy="112" r="7"/><circle cx="105" cy="108" r="6"/></g>
-          <g fill="#e0bb55"><circle cx="150" cy="62" r="8"/><circle cx="163" cy="56" r="7"/><circle cx="158" cy="70" r="6"/></g>
-          <g fill="#d4a83a"><circle cx="205" cy="30" r="6"/><circle cx="216" cy="25" r="5"/><circle cx="211" cy="37" r="5"/></g>
-          <g fill="#4a6741"><ellipse cx="120" cy="85" rx="22" ry="5" transform="rotate(-30 120 85)"/><ellipse cx="185" cy="45" rx="20" ry="5" transform="rotate(-30 185 45)"/></g>
-          <g fill="#2d3a2e"><ellipse cx="60" cy="60" rx="7" ry="5" transform="rotate(-20 60 60)"/><rect x="65" y="25" width="2.5" height="36"/></g>
-          <g fill="#2d3a2e"><ellipse cx="220" cy="105" rx="7" ry="5" transform="rotate(-20 220 105)"/><rect x="225" y="70" width="2.5" height="36"/></g>
-        </svg>
-      </div>
-      <p class="eyebrow">Independent record label &amp; app studio · Fremantle, Western Australia</p>
-      <h1>Sufy<em>studios</em></h1>
-      <p class="lede">Apps and music by Frederick Bertram, aka Sufy: instruments for drones and meditation, and ambient sounds, live improvisation and sacred vocal settings.</p>
-      <div class="hero-links">
-        <a class="button primary" href="#apps">Explore the apps</a>
-        <a class="button ghost" href="#music">Listen</a>
+    <!-- ============ HERO: LINER NOTES ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-split">
+
+        <div class="sleeve">
+          <p class="eyebrow">Independent record label &amp; app studio · Fremantle, Western Australia</p>
+          <h1 id="hero-title">Sufy<br>Studios</h1>
+          <p class="lede">Apps and music by Frederick Bertram, aka Sufy: instruments for drones and meditation, and ambient sounds, live improvisation and sacred vocal settings.</p>
+          <div class="hero-links">
+            <a class="button primary" href="#apps">Explore the apps</a>
+            <a class="button ghost" href="#music">Listen</a>
+          </div>
+        </div>
+
+        <div class="notes">
+          <h2 class="side-title">Side A — Instruments</h2>
+          <ol class="tracks">
+            <li>
+              <details>
+                <summary><span class="track-no">A1</span><span class="track-name">DroneSynth</span><span class="track-meta">iOS · Android · Mac · Windows</span></summary>
+                <div class="track-open">
+                  <img src="assets/icons/dronesynth.png" alt="" width="48" height="48">
+                  <p>Drones, pads, plugins.</p>
+                  <p class="track-links"><a href="https://sufystudios.github.io/DroneSynth-Website/">Website</a> · <a href="https://apps.apple.com/app/dronesynth/id6804345659">App Store</a> · <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.synthguide">Google Play</a></p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="track-no">A2</span><span class="track-name">Didgeridoo</span><span class="track-meta">iOS · Android</span></summary>
+                <div class="track-open">
+                  <img src="assets/icons/didgeridoo.png" alt="" width="48" height="48">
+                  <p>Learned from a real didgeridoo.</p>
+                  <p class="track-links"><a href="https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html">Website</a> · <a href="https://apps.apple.com/app/id6840491662">App Store</a> · <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.didgsynth">Google Play</a></p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="track-no">A3</span><span class="track-name">ModeScope</span><span class="track-meta">iOS · Android</span></summary>
+                <div class="track-open">
+                  <img src="assets/icons/modescope.png" alt="" width="48" height="48">
+                  <p>Hear a song. See its mode.</p>
+                  <p class="track-links"><a href="https://sufystudios.github.io/DroneSynth-Website/modescope.html">Website</a> · <a href="https://apps.apple.com/app/modescope/id6846103333">App Store</a> · <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.modescope">Google Play</a></p>
+                </div>
+              </details>
+            </li>
+          </ol>
+
+          <h2 class="side-title">Side B — Devotional</h2>
+          <ol class="tracks">
+            <li>
+              <details>
+                <summary><span class="track-no">B1</span><span class="track-name">Bahá'í Meditations</span><span class="track-meta">iOS · Android</span></summary>
+                <div class="track-open">
+                  <svg class="track-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#0a2340"/><path d="M14 33 Q24 29 34 33" stroke="#f2c46b" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M24 10 L26.5 18 L34.5 18 L28 22.8 L30.4 30.6 L24 25.8 L17.6 30.6 L20 22.8 L13.5 18 L21.5 18 Z" fill="#f2c46b"/></svg>
+                  <p>The Writings, read with music.</p>
+                  <p class="track-links"><a href="https://sufystudios.github.io/bahai-apps/">Website</a> · <a href="https://apps.apple.com/app/id6839974674">App Store</a> · <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.bahaimeditations">Google Play</a></p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="track-no">B2</span><span class="track-name">Mashriq: Learn to Chant</span><span class="track-meta">iOS · Android</span></summary>
+                <div class="track-open">
+                  <svg class="track-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#0a2340"/><path d="M12 30 Q19 27 24 31 Q29 27 36 30 V38 Q29 35 24 39 Q19 35 12 38 Z" fill="none" stroke="#f2c46b" stroke-width="1.6" stroke-linejoin="round"/><line x1="24" y1="31" x2="24" y2="39" stroke="#f2c46b" stroke-width="1.4"/></svg>
+                  <p>Learn to chant in Arabic.</p>
+                  <p class="track-links"><a href="https://sufystudios.github.io/bahai-apps/">Website</a> · <a href="https://apps.apple.com/app/id6838673002">App Store</a></p>
+                </div>
+              </details>
+            </li>
+          </ol>
+
+          <h2 class="side-title">Bonus — Music</h2>
+          <ol class="tracks">
+            <li><a class="track-link" href="#bands"><span class="track-no">+</span><span class="track-name">Hollow Reed</span><span class="track-meta">Bands</span></a></li>
+            <li><a class="track-link" href="#bands"><span class="track-no">+</span><span class="track-name">EnyO · Priya</span><span class="track-meta">Bands</span></a></li>
+            <li><a class="track-link" href="#music"><span class="track-no">+</span><span class="track-name">YouTube · Spotify</span><span class="track-meta">Listen</span></a></li>
+          </ol>
+
+          <p class="credits">Written, designed and built by Sufy. No accounts, no tracking, no ads.</p>
+        </div>
+
       </div>
     </section>
 
     <!-- ============ APPS ============ -->
     <section id="apps" class="section">
-      <h2>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" stroke="#7a6a3a" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="3" fill="#d4a83a"/></svg>
-        Apps
-      </h2>
+      <h2>Apps</h2>
       <p class="prose">Instruments and companions I design and build myself.</p>
       <div class="grid cards">
         <article class="card">
@@ -104,8 +173,11 @@
           <p class="meta">iOS · Android</p>
           <p>Live key and mode detector, chord scope, spectrum analyser, key-signature &amp; lead-sheet camera reader, and 0.1-cent strobe tuner.</p>
           <p class="app-links">
-            <a href="https://sufystudios.github.io/DroneSynth-Website/modescope.html">Website</a> ·
-            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.modescope">Google Play</a>
+            <a href="https://sufystudios.github.io/DroneSynth-Website/modescope.html">Website</a>
+          </p>
+          <p class="store-badges">
+            <a href="https://apps.apple.com/app/modescope/id6846103333"><img src="assets/badges/badge-app-store.svg" alt="Download ModeScope on the App Store" height="40" loading="lazy"></a>
+            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.modescope"><img src="assets/badges/badge-google-play.png" alt="Get ModeScope on Google Play" height="40" loading="lazy"></a>
           </p>
         </article>
 
@@ -132,11 +204,11 @@
               <path d="M19 60 Q40 52 61 60" stroke="#f2c46b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
             </svg>
           </div>
-          <h3><a href="https://sufystudios.github.io/bahai-apps/meditations/">Bahá'í Meditations</a></h3>
+          <h3><a href="https://sufystudios.github.io/bahai-apps/">Bahá'í Meditations</a></h3>
           <p class="meta">iOS · Android</p>
           <p>The Writings of Bahá'u'lláh, the Báb, and 'Abdu'l-Bahá read aloud with music, playlists, and a sleep timer. Free.</p>
           <p class="app-links">
-            <a href="https://sufystudios.github.io/bahai-apps/meditations/">Website</a> ·
+            <a href="https://sufystudios.github.io/bahai-apps/">Website</a> ·
             <a href="https://apps.apple.com/app/id6839974674">App Store</a> ·
             <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.bahaimeditations">Google Play</a>
           </p>
@@ -156,11 +228,11 @@
               <line x1="40" y1="54" x2="40" y2="65" stroke="#f2c46b" stroke-width="1.75"/>
             </svg>
           </div>
-          <h3><a href="https://sufystudios.github.io/bahai-apps/mashriq/">Mashriq: Learn to Chant</a></h3>
+          <h3><a href="https://sufystudios.github.io/bahai-apps/">Mashriq: Learn to Chant</a></h3>
           <p class="meta">iOS · Android</p>
           <p>Learn to chant the Arabic Bahá'í Writings word by word, with pronunciation, vowel marks, meanings, and authorized translation.</p>
           <p class="app-links">
-            <a href="https://sufystudios.github.io/bahai-apps/mashriq/">Website</a> ·
+            <a href="https://sufystudios.github.io/bahai-apps/">Website</a> ·
             <a href="https://apps.apple.com/app/id6838673002">App Store</a>
           </p>
         </article>
@@ -168,12 +240,43 @@
       <p class="more">More experiments and developer tools on <a href="https://github.com/sufystudios">GitHub →</a></p>
     </section>
 
+    <!-- ============ NOW PLAYING (lite YouTube embeds) ============ -->
+    <section id="now-playing" class="section">
+      <h2>Now playing</h2>
+      <p class="prose">The newest video for each app. Each one loads YouTube only when you press play.</p>
+      <div class="grid videos">
+
+        <figure class="video">
+          <button class="lite" type="button" data-id="qApw0Dtb5TQ" aria-label="Play: What mode is this song? (ModeScope)">
+            <img src="assets/videos/qApw0Dtb5TQ.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+          <figcaption><span class="video-app">ModeScope · Dec 2026</span>What mode is this song?</figcaption>
+        </figure>
+
+        <figure class="video">
+          <button class="lite" type="button" data-id="f6SR6RXBQ68" aria-label="Play: Sounds that move by themselves (DroneSynth)">
+            <img src="assets/videos/f6SR6RXBQ68.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+          <figcaption><span class="video-app">DroneSynth · Dec 2026</span>Sounds that move by themselves</figcaption>
+        </figure>
+
+        <figure class="video">
+          <button class="lite" type="button" data-id="6-ZlX6omlhs" aria-label="Play: toot, bark, growl (Didgeridoo)">
+            <img src="assets/videos/6-ZlX6omlhs.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+          <figcaption><span class="video-app">Didgeridoo · Dec 2026</span>Toot, bark, growl</figcaption>
+        </figure>
+
+      </div>
+      <p class="more"><a href="https://www.youtube.com/@SufyMusic/videos">More on YouTube →</a></p>
+    </section>
+
     <!-- ============ ABOUT ============ -->
     <section id="about" class="section">
-      <h2>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#d4a83a"/></svg>
-        About
-      </h2>
+      <h2>About</h2>
       <div class="prose">
         <p>I'm <strong>Frederick Bertram</strong>, an ambient musician and designer based in Fremantle, Western Australia. I perform and record under the artist name <strong>Sufy</strong>, and I run <strong>Sufystudios</strong>, an independent record label.</p>
         <p>My work moves between acoustic and electronic: live alto and concert flute improvisation, sacred vocal settings, and the instruments I design and build myself — like DroneSynth and Didgeridoo.</p>
@@ -182,10 +285,7 @@
 
     <!-- ============ MUSIC ============ -->
     <section id="music" class="section">
-      <h2>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="8" cy="17" rx="4" ry="3" fill="#7a6a3a"/><rect x="11" y="4" width="2" height="14" fill="#7a6a3a"/></svg>
-        Music
-      </h2>
+      <h2>Music</h2>
       <div class="prose">
         <p>Ambient and acoustic music, live improvisation and sacred vocal settings. Listen on <a href="https://www.youtube.com/@SufyMusic">YouTube</a>, <a href="https://music.youtube.com/@SufyMusic">YouTube Music</a> or <a href="https://open.spotify.com/artist/1NMSL6tboFeeFbdjUDLxjz">Spotify</a> — or search for <strong>Sufy</strong> on your favourite streaming service.</p>
       </div>
@@ -193,10 +293,7 @@
 
     <!-- ============ BANDS ============ -->
     <section id="bands" class="section">
-      <h2>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)" fill="#4a6741"/></svg>
-        Bands
-      </h2>
+      <h2>Bands</h2>
       <div class="prose">
         <p>I write and perform with several bands and collaborators across ambient, folk and sacred music.</p>
       </div>
@@ -227,7 +324,9 @@
     <section id="photos" class="section">
       <div class="photo-support">
         <figure class="photo">
-          <img src="assets/photos/flute.jpg" alt="Frederick Bertram playing concert flute" loading="lazy">
+          <div class="photo-insert">
+            <img src="assets/photos/flute.jpg" alt="Frederick Bertram playing concert flute" loading="lazy">
+          </div>
           <figcaption>Playing concert flute</figcaption>
         </figure>
         <div class="support">
@@ -235,7 +334,7 @@
           <p>The apps are free and the music is yours to listen to. If something I've made has found a place in your day — a drone you've lost yourself in, a meditation you return to — a small tip helps me keep making more of it.</p>
           <p class="support-note">One-off, any amount, straight to me. No accounts, no subscriptions. And if times are tight, listening and sharing is support too.</p>
           <a class="button donate" href="https://www.paypal.com/donate/?business=fred.bertram@gmail.com&amp;currency_code=AUD" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.5-9C1 8.5 3 5 6.5 5 8.7 5 10.4 6.3 12 8.4 13.6 6.3 15.3 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.1-9.5 9-9.5 9Z" fill="currentColor"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.9-9.5-9C1 8.5 3 5 6.5 5 8.7 5 10.4 6.3 12 8.4 13.6 6.3 15.3 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.1-9.5 9-9.5 9Z" fill="currentColor"/></svg>
             Leave a tip on PayPal
           </a>
           <p class="support-fine">PayPal, in Australian dollars. Thank you.</p>
@@ -263,7 +362,9 @@
       <span>© <span id="year">2026</span> Sufystudios · Frederick Bertram (Sufy)</span>
       <span>Made independently in Fremantle.</span>
     </div>
-    <nav class="footer-links" aria-label="Privacy policies">
+    <p class="footer-line">No accounts. Nothing collected. Support: <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a></p>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#top">Back to top</a>
       <a href="https://sufystudios.github.io/DroneSynth-Website/privacy-policy.html">Music apps privacy</a>
       <a href="https://sufystudios.github.io/bahai-apps/privacy.html">Bahá'í apps privacy</a>
     </nav>
@@ -299,6 +400,22 @@
           }
         });
       }
+
+      // Lite YouTube embeds: the iframe is created only after a click
+      document.querySelectorAll('button.lite').forEach(function (button) {
+        button.addEventListener('click', function () {
+          var id = button.getAttribute('data-id');
+          var frame = document.createElement('iframe');
+          frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1';
+          frame.title = button.getAttribute('aria-label').replace(/^Play: /, '');
+          frame.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+          frame.setAttribute('allowfullscreen', '');
+          frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+          frame.className = 'yt-frame';
+          button.replaceWith(frame);
+          frame.focus();
+        });
+      });
 
       // Photos: show a "+" tile until the image file exists
       document.querySelectorAll('.photo img').forEach(function (img) {
